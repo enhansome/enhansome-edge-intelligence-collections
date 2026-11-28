@@ -21,7 +21,7 @@
                 "open_issues": 3,
                 "owner": "csarron",
                 "repo": "awesome-emdl",
-                "stars": 768,
+                "stars": 767,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -367,7 +367,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-25T09:20:51Z",
-                    "open_issues": 250,
+                    "open_issues": 249,
                     "owner": "tensorflow",
                     "repo": "model-optimization",
                     "stars": 1585,
@@ -498,7 +498,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:06:59.216Z",
+    "last_updated": "2026-11-28T21:03:33.941Z",
     "original_repository_info": {
       "archived": false,
       "description": "About DNN compression and acceleration on Edge Devices.",
