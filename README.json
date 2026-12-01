@@ -370,7 +370,7 @@
                     "open_issues": 249,
                     "owner": "tensorflow",
                     "repo": "model-optimization",
-                    "stars": 1585,
+                    "stars": 1586,
                     "topics": [
                       "compression",
                       "deep-learning",
@@ -498,7 +498,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:21:59.573Z",
+    "last_updated": "2026-12-01T03:58:17.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "About DNN compression and acceleration on Edge Devices.",
